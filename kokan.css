@@ -297,12 +297,11 @@ color: rgb(86, 77, 77);
     {
         width: 90%;
     }
-     .container   { width: 100%; height: auto; margin-left: 0; }
-    .textbox     { width: 100%; }
-    .Text        { height: auto; margin-left: 5%; margin-right: 5%; }
-    .container2  { height: auto; }
-     #Boxes       { width: 100%; height: auto; }
-    .container4  { height: auto; }
+    .container   { width: 100%; min-height: 500px; margin-left: 0; }
+    .container2  { min-height: 500px; }
+    .container4  { min-height: 500px; }
+     #Boxes{ width: 100%; min-height: 500px; }
+
 
 
  }
