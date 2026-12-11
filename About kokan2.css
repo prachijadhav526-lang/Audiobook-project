@@ -397,8 +397,14 @@ a:hover {
     {
         width: 60%;
     }  
+     body
+    {
+        overflow: scroll;
+        overflow-x: hidden;
+    }
 }
-@media screen and (max-width: 767px) {
+/"
+/*@media screen and (max-width: 767px) {
   *, *::before, *::after { box-sizing: border-box; }
 
   html, body {
@@ -409,7 +415,7 @@ a:hover {
 
   img { max-width: 100%; height: auto; }
 
-  /* Banner */
+  /* Banner 
   .img-container { position: relative; width: 100%; height: auto; margin: 0; }
   .textbox {
     position: absolute; inset: 0;
@@ -420,7 +426,7 @@ a:hover {
   .text1 { position: static; width: 100%; height: auto; transform: none; margin: 0; }
   .text1 h1 { font-size: 28px; }
 
-  /* Each container keeps its own role */
+  /* Each container keeps its own role 
   .container1 { width: 100%; height: auto; margin: 0; }
 
   .container3 {
@@ -452,4 +458,4 @@ a:hover {
     width: 100%; height: auto;
     margin: 10px 0; overflow: visible;
   }
-}
+}*/
