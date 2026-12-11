@@ -402,14 +402,14 @@ a:hover {
         overflow: scroll;
         overflow-x: hidden;
     }
-}@media screen and (max-width: 767px) {
+}/*@media screen and (max-width: 767px) {
     * { box-sizing: border-box !important; }
     html, body { width: 100% !important; margin: 0 !important; overflow-x: hidden !important; }
 
-    /* Heading */
+    /* Heading 
     .about-title { font-size: 26px !important; margin: 15px 0 !important; }
 
-    /* Main grey About box */
+    /* Main grey About box 
     .about-container,
     .about-box {
         position: static !important;
@@ -423,7 +423,7 @@ a:hover {
         display: block !important;
     }
 
-    /* Text inside the double border */
+    /* Text inside the double border 
     .about-text {
         position: static !important;
         width: 100% !important;
@@ -435,7 +435,7 @@ a:hover {
         overflow: visible !important;
     }
 
-    /* Image inside the About box */
+    /* Image inside the About box 
     .about-img {
         position: static !important;
         width: 100% !important;
@@ -448,7 +448,7 @@ a:hover {
         height: auto !important;
     }
 
-    /* Paragraph below the About box */
+    /* Paragraph below the About box 
     .about-para {
         position: static !important;
         width: 92% !important;
@@ -458,7 +458,7 @@ a:hover {
         overflow: visible !important;
     }
 
-    /* "To Explore More About Kokan" box */
+    /* "To Explore More About Kokan" box 
     .about-explore {
         position: static !important;
         width: 92% !important;
@@ -524,3 +524,124 @@ a:hover {
     margin: 10px 0; overflow: visible;
   }
 }*/
+@media screen and (max-width: 767px) {
+    * { box-sizing: border-box !important; }
+    html, body { width: 100% !important; margin: 0 !important; overflow-x: hidden !important; }
+
+    /* Heading */
+    .container1 { width: 100% !important; height: auto !important; margin: 10px 0 !important; }
+    .container1 h1 { font-size: 26px !important; padding: 0 12px !important; }
+
+    /* Top block: text and image stacked */
+    .container3 {
+        position: relative !important;
+        left: auto !important;
+        top: auto !important;
+        width: 92% !important;
+        height: auto !important;
+        margin: 15px auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 15px !important;
+        z-index: auto !important;
+    }
+    .box1, .box2 {
+        position: static !important;
+        float: none !important;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        display: block !important;
+    }
+    .box1 .inner2, .box2 .inner2 {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        font-size: 18px !important;
+        overflow: visible !important;
+    }
+    .box2 img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Paragraph block */
+    .b3 {
+        position: static !important;
+        width: 92% !important;
+        height: auto !important;
+        margin: 20px auto !important;
+        font-size: 18px !important;
+        overflow: visible !important;
+    }
+
+    /* "To Explore More" line */
+    .b7 {
+        position: static !important;
+        width: 92% !important;
+        height: auto !important;
+        margin: 20px auto !important;
+        font-size: 20px !important;
+        text-align: center !important;
+    }
+    .b7 p {
+        position: static !important;
+        margin: 0 !important;
+    }
+
+    /* Four speciality buttons: stacked */
+    .container5 {
+        position: static !important;
+        width: 92% !important;
+        height: auto !important;
+        margin: 20px auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+    .button1 {
+        width: 100% !important;
+        height: auto !important;
+        padding: 10px !important;
+        font-size: 18px !important;
+    }
+    .button1 .inner {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+    }
+
+    /* Quote box */
+    .container6 {
+        width: 92% !important;
+        height: auto !important;
+        margin: 20px auto !important;
+    }
+    .inner3 {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 10px !important;
+    }
+
+    /* Desk image */
+    .container4 {
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        margin: 20px 0 !important;
+    }
+    .img2 img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Bottom About Us, Join Us, Contact Us */
+    .b4 {
+        position: static !important;
+        width: 92% !important;
+        height: auto !important;
+        margin: 20px auto !important;
+        font-size: 18px !important;
+    }
+}
