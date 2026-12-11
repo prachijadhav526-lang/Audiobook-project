@@ -644,4 +644,14 @@ a:hover {
         margin: 20px auto !important;
         font-size: 18px !important;
     }
+       /* Stop flex containers from squeezing their children */
+    .container3, .container5, .box1, .box2 {
+        min-height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+    }
+    .container3 > *, .container5 > *, .button1 {
+        flex: 0 0 auto !important;
+        min-height: auto !important;
+    }
 }
