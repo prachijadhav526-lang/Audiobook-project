@@ -402,7 +402,72 @@ a:hover {
         overflow: scroll;
         overflow-x: hidden;
     }
-}
+}@media screen and (max-width: 767px) {
+    * { box-sizing: border-box !important; }
+    html, body { width: 100% !important; margin: 0 !important; overflow-x: hidden !important; }
+
+    /* Heading */
+    .about-title { font-size: 26px !important; margin: 15px 0 !important; }
+
+    /* Main grey About box */
+    .about-container,
+    .about-box {
+        position: static !important;
+        width: 92% !important;
+        height: auto !important;
+        max-height: none !important;
+        margin: 15px auto !important;
+        padding: 10px !important;
+        float: none !important;
+        overflow: visible !important;
+        display: block !important;
+    }
+
+    /* Text inside the double border */
+    .about-text {
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+        margin: 0 0 15px !important;
+        font-size: 18px !important;
+        line-height: 1.6 !important;
+        overflow: visible !important;
+    }
+
+    /* Image inside the About box */
+    .about-img {
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        display: block !important;
+    }
+    .about-img img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Paragraph below the About box */
+    .about-para {
+        position: static !important;
+        width: 92% !important;
+        height: auto !important;
+        margin: 15px auto !important;
+        font-size: 18px !important;
+        overflow: visible !important;
+    }
+
+    /* "To Explore More About Kokan" box */
+    .about-explore {
+        position: static !important;
+        width: 92% !important;
+        height: auto !important;
+        margin: 15px auto !important;
+        font-size: 20px !important;
+        text-align: center !important;
+    }
+  }
 /"
 /*@media screen and (max-width: 767px) {
   *, *::before, *::after { box-sizing: border-box; }
