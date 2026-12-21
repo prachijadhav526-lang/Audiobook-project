@@ -991,7 +991,57 @@ a:hover {
         width: 80%;
     }
 }
-
+ @media screen and (min-width:768px)
+  {
+    .container5
+    {
+        width: 100%;
+    }
+    .container3
+    {
+        width: 90%;
+    }
+    .container4
+    {
+        width: 90%;
+    }
+    .b4
+    {
+        width: 70%;
+    }
+    .container6
+    {
+        width: 50%;
+        overflow: hidden;
+    }
+   .inner3
+   {
+    width: 80%;
+    overflow: hidden;
+    }
+    .box1
+    {
+        overflow: hidden;
+    }
+    .b3
+    {
+        width: 80%; overflow: hidden;
+    }
+    .inner2
+    {
+        overflow: hidden;
+        width: 90%;
+    }
+    .b7
+    {
+        width: 60%;
+    }  
+     body
+    {
+        overflow: scroll;
+        overflow-x: hidden;
+    }
+}
 
 
 
