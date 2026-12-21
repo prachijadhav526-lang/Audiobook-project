@@ -275,7 +275,7 @@ a:hover {
     justify-content: center;
     align-items: center;
 }
-/*@media screen and (max-width:600px)
+@media screen and (max-width:600px)
 {
      body
     {
@@ -351,8 +351,8 @@ a:hover {
         margin-left: 6px;
     }
   }
-*/
-/*  @media screen and (min-width:768px)
+
+@media screen and (min-width:768px)
   {
     .container5
     {
@@ -397,7 +397,7 @@ a:hover {
     {
         width: 60%;
     }  
-}*/
+}
 /*@media screen and (max-width: 767px) {
     * { box-sizing: border-box !important; }
     html, body { width: 100% !important; margin: 0 !important; overflow-x: hidden !important; }
@@ -517,38 +517,4 @@ a:hover {
     img { max-width: 100% !important; height: auto !important; }
 }
 */
-@media screen and (max-width: 767px) {
-  .container1,
-  .container3,
-  .container4,
-  .container5,
-  .container6 {
-    padding: 16px !important;
-    margin: 18px 0 !important;
-    gap: 18px !important;
-    height: auto !important;
-    min-height: 0 !important;
-  }
-
-  .box1,
-  .box2,
-  .b3,
-  .b4,
-  .b7,
-  .button1 {
-    padding: 18px !important;
-    margin: 12px 0 !important;
-    height: auto !important;
-    min-height: 0 !important;
-  }
-
-  .inner,
-  .inner2,
-  .inner3 {
-    padding: 16px !important;
-    margin: 0 !important;
-    height: auto !important;
-  }
-}
-
 
