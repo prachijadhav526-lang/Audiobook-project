@@ -398,4 +398,41 @@ a:hover {
         width: 60%;
     }  
 }
+@media screen and (max-width: 767px) {
+    * { box-sizing: border-box !important; }
+    html, body { width: 100% !important; margin: 0 !important; overflow-x: hidden !important; }
+    img { max-width: 100% !important; height: auto !important; }
 
+    /* Heading */
+    .container1 { width: 100% !important; height: auto !important; margin: 20px 0 !important; }
+    .container1 h1 { font-size: 32px !important; }
+
+    /* About boxes (box1 text, box2 image) */
+    .container3 { position: static !important; width: 100% !important; height: auto !important; margin: 20px 0 !important; display: flex !important; flex-direction: column !important; align-items: center !important; gap: 20px !important; z-index: auto !important; }
+    .box1, .box2 { position: static !important; width: 90% !important; height: auto !important; margin: 0 auto !important; }
+    .inner2 { width: 100% !important; height: auto !important; margin: 0 !important; padding: 10px !important; font-size: 18px !important; }
+    .inner2 img { width: 100% !important; height: auto !important; }
+
+    /* Paragraph block */
+    .b3 { position: static !important; width: 90% !important; height: auto !important; margin: 20px auto !important; font-size: 18px !important; }
+    .b3 p { margin: 0 !important; }
+
+    /* "To Explore More" line (overrides the inline absolute style) */
+    .b7 { position: static !important; width: 90% !important; height: auto !important; margin: 30px auto !important; font-size: 22px !important; }
+    .b7 p { position: static !important; margin: 0 !important; }
+
+    /* Four option cards */
+    .container5 { position: static !important; width: 100% !important; height: auto !important; margin: 20px 0 !important; display: flex !important; flex-direction: column !important; align-items: center !important; gap: 20px !important; }
+    .button1 { width: 90% !important; height: auto !important; min-height: 0 !important; margin: 0 !important; font-size: 20px !important; }
+    .button1 img { height: 80px !important; width: auto !important; }
+    .button1 h2 { margin-top: 10px !important; }
+
+    /* Quote box */
+    .container6 { width: 90% !important; height: auto !important; margin: 30px auto !important; }
+    .inner3 { width: 100% !important; height: auto !important; margin: 0 !important; font-size: 18px !important; }
+
+    /* Footer image and text */
+    .container4 { position: static !important; width: 100% !important; height: auto !important; margin: 20px 0 !important; }
+    .container4 img { width: 100% !important; height: auto !important; }
+    .b4 { position: static !important; width: 90% !important; height: auto !important; margin: 20px auto !important; font-size: 18px !important; }
+}
