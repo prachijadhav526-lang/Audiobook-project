@@ -435,4 +435,31 @@ a:hover {
     .container4 { position: static !important; width: 100% !important; height: auto !important; margin: 20px 0 !important; }
     .container4 img { width: 100% !important; height: auto !important; }
     .b4 { position: static !important; width: 90% !important; height: auto !important; margin: 20px auto !important; font-size: 18px !important; }
+
+  
+    /* Stop flex children from shrinking or squeezing */
+    .container3, .container5 { flex-direction: column !important; flex-wrap: nowrap !important; }
+    .container3 > *, .container5 > *, .box1, .box2, .button1, .container6, .container4 {
+        flex: 0 0 auto !important;
+        flex-shrink: 0 !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        overflow: visible !important;
+    }
+
+    /* Let boxes grow with their content */
+    .box1, .box2, .inner2, .inner, .inner3, .button1 .inner, .container6 {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+    }
+
+    /* Keep the image boxes from squeezing */
+    .inner2 img, .container4 img, .button1 img {
+        flex-shrink: 0 !important;
+        min-width: 0 !important;
+    }
 }
+
