@@ -352,7 +352,7 @@ a:hover {
     }
   }
 */
-  @media screen and (min-width:768px)
+/*  @media screen and (min-width:768px)
   {
     .container5
     {
@@ -397,7 +397,7 @@ a:hover {
     {
         width: 60%;
     }  
-}
+}*/
 @media screen and (max-width: 767px) {
     * { box-sizing: border-box !important; }
     html, body { width: 100% !important; margin: 0 !important; overflow-x: hidden !important; }
