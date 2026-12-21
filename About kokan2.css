@@ -404,7 +404,7 @@ a:hover {
     }
 }
 
-/* General responsive correction */
+/* General responsive correction 
 
 * {
     box-sizing: border-box;
@@ -421,7 +421,7 @@ img {
     height: auto;
 }
 
-/* Mobile screens */
+/* Mobile screens 
 
 @media screen and (max-width: 767px) {
 
@@ -473,5 +473,5 @@ img {
       height:auto;
       margin: 0 auto;
       
-}
+}*/
 
