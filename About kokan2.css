@@ -933,7 +933,7 @@ a:hover {
 
 /* =====================================
    TABLET RESPONSIVENESS
-===================================== */
+===================================== 
 
 @media screen and (min-width: 601px) and (max-width: 1024px) {
 
@@ -990,7 +990,7 @@ a:hover {
     .b7 {
         width: 80%;
     }
-}
+}*/
  @media screen and (min-width:768px)
   {
     .container5
