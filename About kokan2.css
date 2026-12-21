@@ -404,7 +404,7 @@ a:hover {
     }
 }
 
-/* General responsive correction 
+/* General responsive correction */
 
 * {
     box-sizing: border-box;
@@ -430,25 +430,25 @@ img {
     .container4,
     .container5,
     .container6 {
-        width: 100% !important;
-        max-width: 100% !important;
-        height: auto !important;
-        margin: 20px auto !important;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 20px auto;
     }
 
     .b1, .b2, .b3, .b4,
-    .box1, .box2 {
-        width: 92% !important;
-        max-width: 92% !important;
-        height: auto !important;
-        margin: 15px auto !important;
-        position: static !important;
+     {
+        /*width: 92%;*/
+        max-width: 92%;
+        height: auto;
+        margin: 15px auto;
+        position:relative;
     }
 
     .container3,
     .container5 {
-        display: flex !important;
-        flex-direction: column !important;
+        display: flex;
+        flex-direction: column;
         gap: 15px;
     }
 
@@ -457,5 +457,21 @@ img {
         height: auto !important;
         margin: 10px auto !important;
     }
+   .b7{
+      width:95%;
+      height:auto;
+      margin:20px auto;
+   }
+   .b7 p
+   {
+      position:static;
+      margin:0;
+   }
+   .box1, .box2
+   {
+      width:100%;
+      height:auto;
+      margin: 0 auto;
+      
 }
 
