@@ -421,7 +421,7 @@ img {
     height: auto;
 }
 
-/* Mobile screens 
+/* Mobile screens */
 
 @media screen and (max-width: 767px) {
 
@@ -438,7 +438,7 @@ img {
 
     .b1, .b2, .b3, .b4,
      {
-        /*width: 92%;
+        
         max-width: 92%;
         height: auto;
         margin: 15px auto;
@@ -474,4 +474,4 @@ img {
       margin: 0 auto;
       
 }
-*/
+
