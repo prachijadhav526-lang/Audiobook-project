@@ -460,6 +460,28 @@ a:hover {
     .inner2 img, .container4 img, .button1 img {
         flex-shrink: 0 !important;
         min-width: 0 !important;
-    }
+
+       
+    /* give boxes breathing room */
+    .box1, .box2 { padding: 10px !important; background-color: rgb(233, 229, 225) !important; }
+    .inner2 { padding: 15px !important; overflow: visible !important; text-align: left !important; line-height: 1.5 !important; }
+    .b3 { padding: 15px !important; overflow: visible !important; line-height: 1.5 !important; }
+    .b3 p, .inner2 p { line-height: 1.5 !important; }
+
+    /* option cards: taller and padded */
+    .button1 { min-height: 260px !important; padding: 20px !important; }
+    .button1 .inner { padding: 10px !important; }
+
+    /* quote box */
+    .container6 { padding: 15px !important; overflow: visible !important; }
+    .inner3 { padding: 15px !important; margin: 0 !important; overflow: visible !important; }
+
+    /* "To Explore More" box */
+    .b7 { padding: 15px !important; overflow: visible !important; }
+
+    /* footer text over the image */
+    .container4 { overflow: visible !important; }
 }
+    }
+
 
