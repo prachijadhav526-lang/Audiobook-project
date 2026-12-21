@@ -275,7 +275,7 @@ a:hover {
     justify-content: center;
     align-items: center;
 }
-@media screen and (max-width:600px)
+/*@media screen and (max-width:600px)
 {
      body
     {
@@ -351,7 +351,7 @@ a:hover {
         margin-left: 6px;
     }
   }
-
+*/
   @media screen and (min-width:768px)
   {
     .container5
@@ -459,7 +459,7 @@ a:hover {
     /* Keep the image boxes from squeezing */
     .inner2 img, .container4 img, .button1 img {
         flex-shrink: 0 !important;
-        min-width: 0 !important;
+        min-width: 0 !important;}
 
        
     /* give boxes breathing room */
